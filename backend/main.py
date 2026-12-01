@@ -15,7 +15,7 @@ app = FastAPI(title="Live Location Tracker API")
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:5173"],
+    allow_origins=["http://localhost:5173", "https://u-tracker-c1nx.vercel.app"],
     allow_credentials=False,
     allow_methods=["*"],
     allow_headers=["*"],
